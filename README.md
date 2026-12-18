@@ -1,4 +1,4 @@
-I’m **Oguzcan (Oz)**, a **Data Analyst** with **8 years of experience** across marketing and product analytics. I
+I’m **Oguzcan (Oz)**, a **Data Analyst** with **5+ years of experience** across marketing and product analytics. I
 help teams turn business questions into clear metrics, test ideas, and use the results to decide what to do next.
 
 ### 📊 What I work on
