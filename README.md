@@ -1,11 +1,25 @@
-## Hi there 👋
+I’m **Oguzcan (Oz)**, a **Data Analyst** with **8 years of experience** across marketing and product analytics. I
+help teams turn business questions into clear metrics, test ideas, and use the results to decide what to do next.
 
-I’m **Oguzcan (Oz)**, a passionate **Data Analyst** with over **5+ years of experience** in the field. I hold a **Master of Science in Economics and Management Science** and specialize in analyzing complex data and providing actionable insights that drive business decision-making.
+### 📊 What I work on
 
-### 🌱 **I’m currently learning**:
-I'm diving deeper into **Data Science** to better understand its potential implications for my role as a Data Analyst and how advanced techniques can unlock new opportunities in business strategy, predictive modeling, and automation.
+- **Experiments and measurement**: Choosing what to measure and checking whether a change made a difference.
+- **Predictive models and business cases**: Using data to estimate what might happen and weigh the trade-offs.
+- **Data pipelines and self-serve tools**: Making it easier for teams to answer their own questions with numbers they
+can trust.
 
-### 🔧 **Tech Stack**:
-- **SQL**: For data extraction, manipulation, and database management.
-- **Python**: Leveraging libraries like Pandas, NumPy, and Matplotlib for data analysis and visualization.
-- **Tableau**: Creating interactive dashboards and data visualizations to communicate insights effectively.
+### 🌱 What I’m exploring
+
+I’m exploring how **AI can take repetitive work off analysts’ plates** without skipping the checks that make the
+results reliable.
+
+### 🔧 Tech Stack
+
+- **SQL & Python**: Analysis, data modeling, and automation.
+- **Databricks**: Data pipelines and shared datasets.
+- **Tableau & Looker**: Dashboards that make results easy to explore.
+- **Git & GitHub**: Version control and collaboration.
+
+### 🎓 Education
+
+**MSc in Quantitative Management Science** · Humboldt University of Berlin
